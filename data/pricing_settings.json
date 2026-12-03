@@ -1,0 +1,87 @@
+{
+    "default_markup": 5000,
+    "category_markups": {
+        "Coffee": 5000,
+        "Non Coffee": 5000,
+        "Frappe": 5000,
+        "Food": 4500,
+        "Minuman": 5000,
+        "Makanan": 4500,
+        "Bundling": 0
+    },
+    "item_markup_overrides": {
+        "Kopi Kenangan Mantan": 6000
+    },
+    "single_item_fee": 0,
+    "plastic_bag_fee": 1000,
+    "bundling_status": {
+        "bundle_2_cup_large": true,
+        "bundle_2_frappe": true,
+        "promo_minuman_special": true,
+        "bundle_hemat_3_item": true
+    },
+    "disabled_bundling_options": [],
+    "web_hours": {
+        "enabled": true,
+        "open": "09:00",
+        "close": "12:00",
+        "closed_message": "♡ Maaf, jam operasional pemesanan Kedai Kyuti saat ini sedang tutup. Jam layanan pemesanan kami adalah pukul 09.00 - 12.00 WIB. Kamu tetap bisa melihat-lihat menu terlebih dahulu ya! ♡",
+        "force_status": "auto"
+    },
+    "admin_passcode": "WHOSUTII26",
+    "updated_at": "2026-11-12T16:20:06+07:00",
+    "addons": [
+        {
+            "id": "topping",
+            "name": "Topping",
+            "hint": "opsional, boleh lebih dari satu",
+            "values": [
+                {
+                    "id": "espresso_kenangan",
+                    "text": "Espresso Shot Kenangan Blend",
+                    "price": 6000
+                },
+                {
+                    "id": "espresso_juwara",
+                    "text": "Espresso Shot Juwara Beans",
+                    "price": 6000
+                },
+                {
+                    "id": "golden_boba",
+                    "text": "Golden Boba",
+                    "price": 6000
+                },
+                {
+                    "id": "grass_jelly",
+                    "text": "Grass Jelly",
+                    "price": 6000
+                },
+                {
+                    "id": "oreo",
+                    "text": "Oreo",
+                    "price": 6000
+                },
+                {
+                    "id": "whipped_cream_choco",
+                    "text": "Whipped Cream Chocolate",
+                    "price": 6000
+                },
+                {
+                    "id": "whipped_cream_vanilla",
+                    "text": "Whipped Cream Vanilla",
+                    "price": 6000
+                },
+                {
+                    "id": "caramel_crumble",
+                    "text": "Caramel Crumble",
+                    "price": 6000
+                },
+                {
+                    "id": "gula_aren",
+                    "text": "Gula Aren",
+                    "price": 6000
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.7.2",
+      "includeFiles": "config.php,index.php,includes/**,data/**"
+    }
+  },
+  "routes": [
+    {
+      "src": "/assets/img/(.*)",
+      "dest": "/assets/img/$1",
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/assets/(css|js)/(.*)",
+      "dest": "/assets/$1/$2",
+      "headers": {
+        "cache-control": "public, max-age=3600, stale-while-revalidate=86400"
+      }
+    },
+    {
+      "src": "/api/kopken/outlets/?",
+      "dest": "/api/outlets.php"
+    },
+    {
+      "src": "/api/kopken/item/?",
+      "dest": "/api/item.php"
+    },
+    {
+      "src": "/api/kopken/wifi/?",
+      "dest": "/api/wifi.php"
+    },
+    {
+      "src": "/api/kopken/menu/([^/]+)/?",
+      "dest": "/api/menu.php?outlet=$1"
+    },
+    {
+      "src": "/api/kopken/menu/?",
+      "dest": "/api/menu.php"
+    },
+    {
+      "src": "/api/kopken/track/([^/]+)/?",
+      "dest": "/api/track.php?code=$1"
+    },
+    {
+      "src": "/api/kopken/track/?",
+      "dest": "/api/track.php"
+    },
+    {
+      "src": "/api/kopken/order/?",
+      "dest": "/api/order.php"
+    },
+    {
+      "src": "/api/kopken/stock/?",
+      "dest": "/api/stock.php"
+    },
+    {
+      "src": "/api/brand/?",
+      "dest": "/api/brand.php"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/index.php"
+    }
+  ]
+}

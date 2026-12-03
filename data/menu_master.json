@@ -1,0 +1,5657 @@
+{
+    "brand": "kopken",
+    "extras": [],
+    "live": true,
+    "isClosed": false,
+    "source": "kopi kenangan live",
+    "premium": false,
+    "categories": [
+        {
+            "id": "item-coffee",
+            "name": "Coffee",
+            "kind": "item",
+            "items": [
+                "ogarenspeculooslatte",
+                "duashotogaren",
+                "pistachioarenlatte",
+                "cafemaltlatte",
+                "kopikenanganmantan",
+                "caramellatte",
+                "duashoticedshaken",
+                "caramelmacchiato",
+                "hazelnutlatte",
+                "kopisusublackaren",
+                "mochalatte",
+                "vanillalatte",
+                "spanishlatte",
+                "creamyarenlatte",
+                "butterscotcharenlatte",
+                "butterscotchseasaltlatte",
+                "americano",
+                "cappuccino",
+                "latte",
+                "oatsidelatte",
+                "oatsidekopikenanganmantan",
+                "tarocloudlatte",
+                "koreanbananalatte",
+                "bananaamericano",
+                "mochacaramel"
+            ]
+        },
+        {
+            "id": "item-non-coffee",
+            "name": "Non Coffee",
+            "kind": "item",
+            "items": [
+                "matchaespresso",
+                "avocadocoffee",
+                "ogthaitea",
+                "thaitealoaded",
+                "ogarenmilkyspeculoos",
+                "butterscotchseasaltcrumble",
+                "babyccino",
+                "hazelnutchocomilktea",
+                "avocadocaramel",
+                "avocadomilk",
+                "carameldutchchoco",
+                "dutchchocolate",
+                "hazelnutdutchchoco",
+                "lemonblacktea",
+                "kenanganmilktea",
+                "milodinosaurus",
+                "oreoshake",
+                "raspberryhibiscus",
+                "susugrassjelly",
+                "matchalatte",
+                "oatsidematchalatte",
+                "miejudesabon",
+                "miejudeskremes",
+                "frenchfries",
+                "tarocloudmatcha",
+                "taromilk",
+                "tarocloudmilktea",
+                "milkoreocrumble",
+                "freshlemonade",
+                "bananachoco",
+                "chococaramel",
+                "susubobagulaaren"
+            ]
+        },
+        {
+            "id": "item-tea",
+            "name": "Tea",
+            "kind": "item",
+            "items": [
+                "earlgreymilkteaboba",
+                "earlgreytea",
+                "earlgreymilktea",
+                "milkteaboba"
+            ]
+        },
+        {
+            "id": "item-frappe",
+            "name": "Frappe",
+            "kind": "item",
+            "items": [
+                "butterscotchkenanganfrappe",
+                "kopikenanganmantanfrappe",
+                "vanillakenanganfrappe",
+                "dutchchocokenanganfrappe",
+                "chococaramelfrappe",
+                "matchakenanganfrappe"
+            ]
+        },
+        {
+            "id": "item-food",
+            "name": "Food",
+            "kind": "item",
+            "items": [
+                "minibungeoppangcoklat",
+                "minibungeoppangkeju",
+                "minibungeoppangkacangmerah",
+                "spaghettiimut",
+                "nasi",
+                "classicpeanutbutterpanini",
+                "strawberrypeanutbutterpanini",
+                "bambangchococheesetoast",
+                "adamayamtoast",
+                "wahyusapitoast",
+                "buttercroissant",
+                "chocolatecroissant",
+                "chocolatedonut",
+                "sugardonut",
+                "bananachocosoftbakedcookie",
+                "sweethoneysoftbakedcookie",
+                "oatmealraisinsoftbakedcookie",
+                "vanillachouxpuff",
+                "strawberrychouxpuff",
+                "chocolatechouxpuff",
+                "roticoklatklasik",
+                "rotisusumanis",
+                "rotikejumanis",
+                "rotisrikaya",
+                "chocochipcookies",
+                "friendchipcookie",
+                "chickennugget",
+                "chocopeanutbutterpanini",
+                "triplecheesebagel",
+                "doublechocobagel",
+                "saltbreadoriginal",
+                "donutalmond",
+                "sandwichsmokedbeefandcheese",
+                "sandwichchickentartar",
+                "saltbreadchocobutter",
+                "beefcheesejalapeobagel",
+                "oboycoffeetoast",
+                "saltbreadabon",
+                "milkycarameldanish",
+                "chickencurrypastry",
+                "almondcroissant",
+                "berrylovecromboloni",
+                "coffeebutterbun",
+                "canelearen",
+                "arenapplepie",
+                "chocomuffin",
+                "blueberrymuffin",
+                "chocomochaswirltoast",
+                "donuttiramisu",
+                "danishtiramisu",
+                "saltbreadbeefandcheese",
+                "caneleoriginal",
+                "rotigulungabon",
+                "rotigulungaren",
+                "dirtycroissantmilo",
+                "saltbreadsausage",
+                "redvelvetmadnesscookie",
+                "mrhazelnutcookie",
+                "jointhedarksidecookie"
+            ]
+        }
+    ],
+    "items": [
+        {
+            "key": "ogarenspeculooslatte",
+            "id": 11410,
+            "code": "2111467000",
+            "name": "OG Aren Speculoos Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/10c984f9-994b-4d97-8e29-164354598e22?",
+            "desc": "",
+            "price": 15500,
+            "largePrice": 19000,
+            "normalPrice": 21000,
+            "outletPrice": 21000,
+            "largeBase": 28000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 28000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "duashotogaren",
+            "id": 11411,
+            "code": "8954182000",
+            "name": "Dua Shot OG Aren",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/7c81b141-162c-4d41-8285-674283926e56?",
+            "desc": "",
+            "price": 17500,
+            "largePrice": 21000,
+            "normalPrice": 25000,
+            "outletPrice": 25000,
+            "largeBase": 32000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 32000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "pistachioarenlatte",
+            "id": 10603,
+            "code": "1913244000",
+            "name": "Pistachio Aren Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/392219eb-08e1-daf9-69d6-a12a8242e5be",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 26000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "cafemaltlatte",
+            "id": 9880,
+            "code": "9764593000",
+            "name": "Cafe Malt Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/4c582a52-fbc8-2d9e-0007-f6a1c0b5fed6",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20000,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 30000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 30000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "kopikenanganmantan",
+            "id": 9645,
+            "code": "7833007000",
+            "name": "Kopi Kenangan Mantan",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/da484154-47b1-a756-54a4-8b3490fb0eae",
+            "desc": "",
+            "price": 15500,
+            "largePrice": 19500,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 27000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 27000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "Best Seller"
+        },
+        {
+            "key": "caramellatte",
+            "id": 9818,
+            "code": "1771127000",
+            "name": "Caramel Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/630c892e-17a7-0d8c-301f-9e2d33bf1de8",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 23000,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 36000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 36000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "duashoticedshaken",
+            "id": 9821,
+            "code": "5700547000",
+            "name": "Dua Shot Iced Shaken",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/82e14825-c028-65d6-0c70-c352639bcf23",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 25000,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "caramelmacchiato",
+            "id": 9820,
+            "code": "7958284000",
+            "name": "Caramel Macchiato",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/821509a2-815f-3349-896c-9d15f787ab37",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 25000,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "hazelnutlatte",
+            "id": 9822,
+            "code": "3759680000",
+            "name": "Hazelnut Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/5ac8e750-455e-dcf6-a4e4-5fb398bb25bb",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 23000,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 36000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 36000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "kopisusublackaren",
+            "id": 9823,
+            "code": "3394640000",
+            "name": "Kopi Susu Black Aren",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/2ba99b9b-7912-397a-9fea-a21d4073a197",
+            "desc": "",
+            "price": 15500,
+            "largePrice": 20000,
+            "normalPrice": 21000,
+            "outletPrice": 21000,
+            "largeBase": 30000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 30000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "mochalatte",
+            "id": 9829,
+            "code": "1384426000",
+            "name": "Mocha Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/92fe7698-7b99-9b4b-39db-8b01557fecb3",
+            "desc": "",
+            "price": 19000,
+            "largePrice": 24000,
+            "normalPrice": 28000,
+            "outletPrice": 28000,
+            "largeBase": 38000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 38000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "vanillalatte",
+            "id": 9830,
+            "code": "9903149000",
+            "name": "Vanilla Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/6831574a-3d7f-d543-9a0c-bd68e7dcb54a",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 23000,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 36000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 36000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "spanishlatte",
+            "id": 9851,
+            "code": "9602810000",
+            "name": "Spanish Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/e3aa23b8-278d-54a0-0769-0de6e82b4d60",
+            "desc": "",
+            "price": 15000,
+            "largePrice": 19500,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "creamyarenlatte",
+            "id": 9849,
+            "code": "9840203000",
+            "name": "Creamy Aren Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/34ac251c-14e6-44b7-d2b9-b4c63f6e2136",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 21500,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 33000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 33000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "Best Seller"
+        },
+        {
+            "key": "butterscotcharenlatte",
+            "id": 9852,
+            "code": "6100292000",
+            "name": "Butterscotch Aren Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/a1cb7272-f6e2-bb69-950d-59bc87515fd2",
+            "desc": "",
+            "price": 15500,
+            "largePrice": 19500,
+            "normalPrice": 21000,
+            "outletPrice": 21000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "butterscotchseasaltlatte",
+            "id": 9853,
+            "code": "6960127000",
+            "name": "Butterscotch Sea Salt Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/e72f731f-d24e-7fed-372b-86eb398a0d22",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 22500,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 35000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 35000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "americano",
+            "id": 10014,
+            "code": "4021465000",
+            "name": "Americano",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/36155ddd-784d-a7d9-4d02-13d596417078",
+            "desc": "",
+            "price": 13500,
+            "largePrice": 17000,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": 24000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 24000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "cappuccino",
+            "id": 10017,
+            "code": "8188474000",
+            "name": "Cappuccino",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/8a0d42d0-4801-ca84-48e9-7b434b22aee4",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20500,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 31000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 31000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "latte",
+            "id": 10018,
+            "code": "2653593000",
+            "name": "Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/7b33aac1-3e8a-f15d-bb58-158692adf173",
+            "desc": "",
+            "price": 16000,
+            "largePrice": 19500,
+            "normalPrice": 22000,
+            "outletPrice": 22000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "oatsidelatte",
+            "id": 9883,
+            "code": "3147103000",
+            "name": "Oatside Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/4890326b-b307-b2f8-a6f1-1a6ae4b15804",
+            "desc": "",
+            "price": 17500,
+            "largePrice": 21000,
+            "normalPrice": 25000,
+            "outletPrice": 25000,
+            "largeBase": 32000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 32000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "oatsidekopikenanganmantan",
+            "id": 9882,
+            "code": "1458627000",
+            "name": "Oatside Kopi Kenangan Mantan",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/public/c651acb8-3df7-7b75-45e2-f207926d863a",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20000,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 30000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 30000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "tarocloudlatte",
+            "id": 12382,
+            "code": "7245645000",
+            "name": "Taro Cloud Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/73af63fc-8f5c-48c0-aece-da0307e77af8?",
+            "desc": "",
+            "price": 16000,
+            "largePrice": 19500,
+            "normalPrice": 22000,
+            "outletPrice": 22000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "koreanbananalatte",
+            "id": "koreanbananalatte",
+            "code": "1778661",
+            "name": "Korean Banana Latte",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/abf8f929-2d72-42ef-a05d-ebeadec7bb75?",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20500,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 31000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 31000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "bananaamericano",
+            "id": "bananaamericano",
+            "code": "4701583",
+            "name": "Banana Americano",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/c0442198-2f86-4d81-9a55-9aaf35019b92?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18500,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 27000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 27000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "mochacaramel",
+            "id": 11248,
+            "code": "6556288000",
+            "name": "Mocha Caramel",
+            "category": "Coffee",
+            "sourceCategory": "Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/2c86e33d-72e9-432f-abdd-e2019b4fda7a?",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 21500,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 33000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 33000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "matchaespresso",
+            "id": 9827,
+            "code": "7494662000",
+            "name": "Matcha Espresso",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/20738f57-23ed-ea72-85f3-cdd8bc468352",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 22500,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 35000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 35000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "avocadocoffee",
+            "id": 9831,
+            "code": "2895061000",
+            "name": "Avocado Coffee",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/24081765-c705-34a8-eccb-ebccf7f7ae5a",
+            "desc": "",
+            "price": 19000,
+            "largePrice": 24000,
+            "normalPrice": 28000,
+            "outletPrice": 28000,
+            "largeBase": 38000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 38000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "ogthaitea",
+            "id": 11647,
+            "code": "2055831000",
+            "name": "OG Thai Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/4f6889ec-6103-4fa0-a447-b7b3ee2742c9?",
+            "desc": "",
+            "price": 15000,
+            "largePrice": 17500,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "largeBase": 25000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 25000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "thaitealoaded",
+            "id": 11650,
+            "code": "1379233002",
+            "name": "Thai Tea Loaded",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/6663aa38-c764-4ead-9db4-5a79634e9a77?",
+            "desc": "",
+            "price": 19000,
+            "largePrice": 19000,
+            "normalPrice": 28000,
+            "outletPrice": 28000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 28000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "",
+            "largeBase": 28000
+        },
+        {
+            "key": "ogarenmilkyspeculoos",
+            "id": 11413,
+            "code": "6307883000",
+            "name": "OG Aren Milky Speculoos",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/31e167f1-1598-481d-adb9-48669769854b?",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20000,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 30000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 30000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "butterscotchseasaltcrumble",
+            "id": 10218,
+            "code": "3714392000",
+            "name": "Butterscotch Sea Salt Crumble",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/032d2ddc-8df7-6d63-4101-1ccb50298085",
+            "desc": "",
+            "price": 16500,
+            "largePrice": null,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "Best Seller",
+            "largeBase": null
+        },
+        {
+            "key": "babyccino",
+            "id": 9837,
+            "code": "3351380000",
+            "name": "Babyccino",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/afd5cdf3-964b-a63a-6db2-fb8c08410c61",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "hazelnutchocomilktea",
+            "id": 9871,
+            "code": "4298003000",
+            "name": "Hazelnut Choco Milk Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/9766bcc9-55b8-aa14-2a02-6c94e24ddaf4",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20500,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 31000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 31000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "avocadocaramel",
+            "id": 9835,
+            "code": "8689856000",
+            "name": "Avocado Caramel",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/b5179af7-1dd7-aa4e-09f6-e1a1c8295602",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 25000,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "avocadomilk",
+            "id": 9836,
+            "code": "9536776000",
+            "name": "Avocado Milk",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/9f2e7aa5-3c8a-24cf-5944-84a5cc8d4cc8",
+            "desc": "",
+            "price": 17500,
+            "largePrice": 23000,
+            "normalPrice": 25000,
+            "outletPrice": 25000,
+            "largeBase": 36000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 36000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "carameldutchchoco",
+            "id": 9838,
+            "code": "1515179000",
+            "name": "Caramel Dutch Choco",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/c241a3f5-7e20-25be-a067-76170345d684",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 25000,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "dutchchocolate",
+            "id": 9839,
+            "code": "3931425000",
+            "name": "Dutch Chocolate",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/e7dfc639-f112-28b7-4cff-8e1cda6f82b5",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 24000,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 38000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 38000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "hazelnutdutchchoco",
+            "id": 9841,
+            "code": "8593772000",
+            "name": "Hazelnut Dutch Choco",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/d1e575af-ee5a-bbf7-0e41-915c0e5f93d6",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 25000,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "lemonblacktea",
+            "id": 9842,
+            "code": "8734620000",
+            "name": "Lemon Black Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/3be29e5b-7a9d-8cb5-1d97-9667d92378f9",
+            "desc": "",
+            "price": 13500,
+            "largePrice": 17000,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": 24000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 24000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "kenanganmilktea",
+            "id": 9844,
+            "code": "1608769000",
+            "name": "Kenangan Milk Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/5a15d4ef-582c-1391-5e58-e523d6b87398",
+            "desc": "",
+            "price": 16000,
+            "largePrice": 19500,
+            "normalPrice": 22000,
+            "outletPrice": 22000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "milodinosaurus",
+            "id": 9846,
+            "code": "5008474000",
+            "name": "Milo Dinosaurus",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/658f1737-546d-133b-ac36-aea2f524920c",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 20000,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 30000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 30000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "oreoshake",
+            "id": 9854,
+            "code": "3806931000",
+            "name": "Oreo Shake",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/8c0d86d6-3c45-8c5e-4679-ae4f6d935583",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 23000,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 36000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 36000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "raspberryhibiscus",
+            "id": 9855,
+            "code": "4740155000",
+            "name": "Raspberry Hibiscus",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/615287c4-c7a7-272c-c38e-df0c89886391",
+            "desc": "",
+            "price": 15500,
+            "largePrice": 19500,
+            "normalPrice": 21000,
+            "outletPrice": 21000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "susugrassjelly",
+            "id": 9857,
+            "code": "8621085000",
+            "name": "Susu Grass Jelly",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/9717e724-83d5-7c5f-55b9-efbb1b2a7864",
+            "desc": "",
+            "price": 17000,
+            "largePrice": 21000,
+            "normalPrice": 24000,
+            "outletPrice": 24000,
+            "largeBase": 32000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 32000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "matchalatte",
+            "id": 9861,
+            "code": "8101210000",
+            "name": "Matcha Latte",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/97f5cfe8-ad68-1598-9430-1b5f732deedc",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 22000,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 34000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 34000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "oatsidematchalatte",
+            "id": 9864,
+            "code": "2763964000",
+            "name": "Oatside Matcha Latte",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/d048cf0f-ed3f-8b76-26b0-75f651fe5dc7",
+            "desc": "",
+            "price": 17500,
+            "largePrice": 21000,
+            "normalPrice": 25000,
+            "outletPrice": 25000,
+            "largeBase": 32000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 32000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "minibungeoppangcoklat",
+            "id": "minibungeoppangcoklat",
+            "code": "1816056",
+            "name": "Mini Bungeoppang Coklat",
+            "category": "Food",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/a5532abc-f3cf-42a2-879b-9bb4c738ef43?",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "minibungeoppangkeju",
+            "id": "minibungeoppangkeju",
+            "code": "8155532",
+            "name": "Mini Bungeoppang Keju",
+            "category": "Food",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/87168f49-ba32-4772-bf64-f7b4a537d0c3?",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "minibungeoppangkacangmerah",
+            "id": "minibungeoppangkacangmerah",
+            "code": "3638047",
+            "name": "Mini Bungeoppang Kacang Merah",
+            "category": "Food",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ba26300e-0fca-4009-ba3d-23fbfff787bc?",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "miejudesabon",
+            "id": "miejudesabon",
+            "code": "5917699",
+            "name": "Mie Judes Abon",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/dc2380ec-59a7-9148-4905-eca742e80774",
+            "desc": "",
+            "price": 10250,
+            "largePrice": 13500,
+            "normalPrice": null,
+            "outletPrice": 10500,
+            "largeBase": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 17000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "miejudeskremes",
+            "id": "miejudeskremes",
+            "code": "2573799",
+            "name": "Mie Judes Kremes",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/4fce44d0-2596-40d9-dfd2-f42bfd6d61f5",
+            "desc": "",
+            "price": 10250,
+            "largePrice": 13500,
+            "normalPrice": null,
+            "outletPrice": 10500,
+            "largeBase": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 17000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "spaghettiimut",
+            "id": "spaghettiimut",
+            "code": "6551069",
+            "name": "Spaghetti Imut",
+            "category": "Food",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/903e6f29-62dc-7511-d7ef-f9d131a2e679",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "frenchfries",
+            "id": "frenchfries",
+            "code": "4164481",
+            "name": "French Fries",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/a996611c-b0bc-a49e-c581-f96a9cd8b2f0",
+            "desc": "",
+            "price": 11000,
+            "largePrice": 14250,
+            "normalPrice": 12000,
+            "outletPrice": 12000,
+            "largeBase": 18500,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 18500,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "nasi",
+            "id": "nasi",
+            "code": "4291441",
+            "name": "Nasi",
+            "category": "Food",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/e8787031-88f6-f9c1-a692-8ce2fde22285",
+            "desc": "",
+            "price": 7000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 5000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "tarocloudmatcha",
+            "id": 12383,
+            "code": "1269751000",
+            "name": "Taro Cloud Matcha",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ace3b7e3-7320-4adb-b9cb-61752ff91dea?",
+            "desc": "",
+            "price": 16000,
+            "largePrice": 19500,
+            "normalPrice": 22000,
+            "outletPrice": 22000,
+            "largeBase": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "taromilk",
+            "id": 12381,
+            "code": "9590924000",
+            "name": "Taro Milk",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/d388cac3-16df-4519-9e80-f8ef633048b9?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 26000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "tarocloudmilktea",
+            "id": 12380,
+            "code": "8056833000",
+            "name": "Taro Cloud Milk Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/72c9b4d3-a487-457d-8e94-060d3aee9b1e?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 26000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "milkoreocrumble",
+            "id": "milkoreocrumble",
+            "code": "1169082",
+            "name": "Milk Oreo Crumble",
+            "category": "Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/d27c63d0-4931-60fd-5eec-0963bdf095fc",
+            "desc": "",
+            "price": 19500,
+            "largePrice": null,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "freshlemonade",
+            "id": "freshlemonade",
+            "code": "7693496",
+            "name": "Fresh Lemonade",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/a68ad5fc-839b-e7b4-c502-8535f7e76e55",
+            "desc": "",
+            "price": 15000,
+            "largePrice": 17000,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 24000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": "",
+            "largeBase": 24000
+        },
+        {
+            "key": "bananachoco",
+            "id": "bananachoco",
+            "code": "2662471",
+            "name": "Banana Choco",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/dda71d19-28a8-4737-95da-fdb94a44892e?",
+            "desc": "",
+            "price": 17000,
+            "largePrice": 21000,
+            "normalPrice": 24000,
+            "outletPrice": 24000,
+            "largeBase": 32000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 32000,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "chococaramel",
+            "id": 11261,
+            "code": "5392979000",
+            "name": "Choco Caramel",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/6ea1cf28-bb9f-40f7-9b6d-94b24f1da329?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 26000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "earlgreymilkteaboba",
+            "id": "earlgreymilkteaboba",
+            "code": "7327773",
+            "name": "Earl Grey Milk Tea Boba",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/25b1744f-b919-bd7c-f760-50fc9ab18534",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 19750,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 29500,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29500,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "earlgreytea",
+            "id": 12677,
+            "code": "6849707000",
+            "name": "Earl Grey Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/20f8d22d-ad8b-4597-9553-e2bd5b3ca63e?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "earlgreymilktea",
+            "id": "earlgreymilktea",
+            "code": "1552212",
+            "name": "Earl Grey Milk Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/b38584e6-4307-277c-0aec-7dad003d977b",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 17750,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 25500,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 25500,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "milkteaboba",
+            "id": "milkteaboba",
+            "code": "6768949",
+            "name": "Milk Tea Boba",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/ac6ad7a6-539b-3e88-87ed-81b36161fbc8",
+            "desc": "",
+            "price": 16500,
+            "largePrice": 19750,
+            "normalPrice": 23000,
+            "outletPrice": 23000,
+            "largeBase": 29500,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 29500,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "susubobagulaaren",
+            "id": "susubobagulaaren",
+            "code": "6886332",
+            "name": "Susu Boba Gula Aren",
+            "category": "Non Coffee",
+            "sourceCategory": "Non-Kopi",
+            "img": "https://cdn.kopikenangan.com/public/b2ef4bb3-8f8f-5b0f-bbb4-70121852ba28",
+            "desc": "",
+            "price": 17000,
+            "largePrice": 20500,
+            "normalPrice": 24000,
+            "outletPrice": 24000,
+            "largeBase": 31000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 31000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "butterscotchkenanganfrappe",
+            "id": 10019,
+            "code": "4187986000",
+            "name": "Butterscotch Kenangan Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/public/36ac278e-5212-00b3-ce73-e347a88b0372",
+            "desc": "",
+            "price": 20000,
+            "largePrice": 25000,
+            "normalPrice": 30000,
+            "outletPrice": 30000,
+            "largeBase": 40000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 40000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "kopikenanganmantanfrappe",
+            "id": 10015,
+            "code": "9318104000",
+            "name": "Kopi Kenangan Mantan Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/public/18899b9c-b242-468f-1839-c096e27b0225",
+            "desc": "",
+            "price": 18500,
+            "largePrice": 22500,
+            "normalPrice": 27000,
+            "outletPrice": 27000,
+            "largeBase": 35000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 35000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "vanillakenanganfrappe",
+            "id": 10016,
+            "code": "5865175000",
+            "name": "Vanilla Kenangan Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/public/839fa121-427c-110e-6550-479d604d1f2d",
+            "desc": "",
+            "price": 17500,
+            "largePrice": 21500,
+            "normalPrice": 25000,
+            "outletPrice": 25000,
+            "largeBase": 33000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 33000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "dutchchocokenanganfrappe",
+            "id": 9892,
+            "code": "7054742000",
+            "name": "Dutch Choco Kenangan Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/public/0bf0ec79-18a9-414f-4b7e-e50b940495bf",
+            "desc": "",
+            "price": 19500,
+            "largePrice": 23500,
+            "normalPrice": 29000,
+            "outletPrice": 29000,
+            "largeBase": 37000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 37000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "chococaramelfrappe",
+            "id": "chococaramelfrappe",
+            "code": "3014292",
+            "name": "Choco Caramel Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/c96dd180-921d-4b2b-8967-97bc60af7f8d?",
+            "desc": "",
+            "price": 19000,
+            "largePrice": 22500,
+            "normalPrice": 28000,
+            "outletPrice": 28000,
+            "largeBase": 35000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 35000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "matchakenanganfrappe",
+            "id": 10020,
+            "code": "8272775000",
+            "name": "Matcha Kenangan Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Frappe",
+            "img": "https://cdn.kopikenangan.com/public/f3c9aacf-fbae-370a-082d-9e719e4909e7",
+            "desc": "",
+            "price": 21000,
+            "largePrice": 26500,
+            "normalPrice": 32000,
+            "outletPrice": 32000,
+            "largeBase": 43000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": 43000,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "classicpeanutbutterpanini",
+            "id": 12435,
+            "code": "5957219000",
+            "name": "Classic Peanut Butter Panini",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/897b3ee2-0ee9-4a10-84b7-6ad64ccc3fcb?",
+            "desc": "",
+            "price": 13000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "strawberrypeanutbutterpanini",
+            "id": 12437,
+            "code": "1272466000",
+            "name": "Strawberry Peanut Butter Panini",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/1818734e-23b9-4404-99b1-2667d706981b?",
+            "desc": "",
+            "price": 14000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "bambangchococheesetoast",
+            "id": 5915,
+            "code": "1736117000",
+            "name": "Bambang Choco Cheese Toast",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/bccc5e24-0e25-1a67-1361-5b22783c1833",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "adamayamtoast",
+            "id": 5918,
+            "code": "8355692000",
+            "name": "Adam Ayam Toast",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/79146711-94ca-c5cf-8b18-11205acac4b7",
+            "desc": "",
+            "price": 14000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "wahyusapitoast",
+            "id": 5917,
+            "code": "9341610000",
+            "name": "Wahyu Sapi Toast",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/9844851e-1ef8-dc73-309f-24bad50dffab",
+            "desc": "",
+            "price": 14000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "buttercroissant",
+            "id": 3049,
+            "code": "8644378000",
+            "name": "Butter Croissant",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/c45258b8-74b3-fb41-090d-b9f3a58cc343",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocolatecroissant",
+            "id": 3050,
+            "code": "0413320000",
+            "name": "Chocolate Croissant",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/c1f26135-eacc-4eca-0444-8356c507e0db",
+            "desc": "",
+            "price": 14500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocolatedonut",
+            "id": 9010,
+            "code": "9271252000",
+            "name": "Chocolate Donut",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/6eb95cd8-4dc2-2f07-c77b-78a5789f1c89",
+            "desc": "",
+            "price": 11000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 13000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "sugardonut",
+            "id": 9008,
+            "code": "2743263000",
+            "name": "Sugar Donut",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/8ee8824b-5f64-470c-57aa-d6b81a7ba9f1",
+            "desc": "",
+            "price": 9500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 10000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "bananachocosoftbakedcookie",
+            "id": "bananachocosoftbakedcookie",
+            "code": "5043322",
+            "name": "Bananachoco Soft Baked Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/05eb553f-d71c-4fef-aa17-d21c58d62ff1?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "sweethoneysoftbakedcookie",
+            "id": 12058,
+            "code": "9785533000",
+            "name": "Sweet Honey Soft Baked Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/690b5282-8bfe-4066-b34e-8091c54e7914?",
+            "desc": "",
+            "price": 13000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "oatmealraisinsoftbakedcookie",
+            "id": 12060,
+            "code": "9536550000",
+            "name": "Oatmeal Raisin Soft Baked Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/bf2761e1-0e2f-4e6d-9fd6-3c573c1648c9?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "vanillachouxpuff",
+            "id": 11205,
+            "code": "8303484000",
+            "name": "Vanilla Choux Puff",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/856c89ab-af73-4fd8-a990-58013c896c6c?",
+            "desc": "",
+            "price": 10500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 12000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "strawberrychouxpuff",
+            "id": 11207,
+            "code": "3236278000",
+            "name": "Strawberry Choux Puff",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/573912ec-701c-4e99-802e-affd7eef6e9b?",
+            "desc": "",
+            "price": 10500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 12000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocolatechouxpuff",
+            "id": 11206,
+            "code": "1177693000",
+            "name": "Chocolate Choux Puff",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/207e4c8e-2d59-4bdd-8c15-a5c4176dce1a?",
+            "desc": "",
+            "price": 11000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 12000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "roticoklatklasik",
+            "id": 3469,
+            "code": "2918119000",
+            "name": "Roti Coklat Klasik",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/b10ffd87-6f6e-fb75-8a37-2b1e993bdc8a",
+            "desc": "",
+            "price": 9000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 9000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "Best Seller",
+            "largeBase": null
+        },
+        {
+            "key": "rotisusumanis",
+            "id": 3473,
+            "code": "6271571000",
+            "name": "Roti Susu Manis",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/c84c79bb-893d-c83d-3562-c48b40c66aa8",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 10000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotikejumanis",
+            "id": 3466,
+            "code": "8442449000",
+            "name": "Roti Keju Manis",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/682e9719-e692-1872-c174-d634a34ff67d",
+            "desc": "",
+            "price": 11000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 13000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotisrikaya",
+            "id": 4299,
+            "code": "4136526000",
+            "name": "Roti Srikaya",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/a5bbc92a-9abe-d2f3-daf9-b00dca1ac336",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocochipcookies",
+            "id": 5965,
+            "code": "8663835000",
+            "name": "Choco Chip Cookies",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/4974032d-c48d-eac4-93a9-a5d47eaf5f60",
+            "desc": "",
+            "price": 12500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "friendchipcookie",
+            "id": "friendchipcookie",
+            "code": "8273358",
+            "name": "Friend Chip Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/bf62a77f-41cf-babb-97e1-4dfc6a889487",
+            "desc": "",
+            "price": 13000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chickennugget",
+            "id": "chickennugget",
+            "code": "3023088",
+            "name": "Chicken Nugget",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/08e51ff5-1cc0-0e74-6ee4-923f117374fd",
+            "desc": "",
+            "price": 8500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 8000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocopeanutbutterpanini",
+            "id": 12436,
+            "code": "5952206000",
+            "name": "Choco Peanut Butter Panini",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ebb8c338-239c-4fa8-ab74-0ce949897828?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "triplecheesebagel",
+            "id": 12371,
+            "code": "5641200000",
+            "name": "Triple Cheese Bagel",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/186b5436-c2a5-4b4e-bef4-319943616c12?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "doublechocobagel",
+            "id": 12370,
+            "code": "6493381000",
+            "name": "Double Choco Bagel",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/63681082-b5b6-4943-b58b-96c6b8c64734?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "saltbreadoriginal",
+            "id": 11003,
+            "code": "9370104000",
+            "name": "Salt Bread Original",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/13fe0b4c-b159-4b60-91ae-b3a6f6552746?",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "donutalmond",
+            "id": "donutalmond",
+            "code": "2363098",
+            "name": "Donut Almond",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ee829769-9e58-4125-b31f-7aa1e8dbfad2?",
+            "desc": "",
+            "price": 11500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "sandwichsmokedbeefandcheese",
+            "id": 10587,
+            "code": "1581055000",
+            "name": "Sandwich Smoked Beef and Cheese",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/133d50a5-fb4b-4777-94c7-00b8f9c76089?",
+            "desc": "",
+            "price": 15500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 22000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "sandwichchickentartar",
+            "id": "sandwichchickentartar",
+            "code": "2525516",
+            "name": "Sandwich Chicken Tartar",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/aa9afa47-1937-4282-b13c-6cc04fc69d75?",
+            "desc": "",
+            "price": 17000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 25000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "saltbreadchocobutter",
+            "id": 11827,
+            "code": "1397942000",
+            "name": "Salt Bread Choco Butter",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/091b6b3e-dd10-45fc-9d49-a905dc713228?",
+            "desc": "",
+            "price": 10500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 12000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "beefcheesejalapeobagel",
+            "id": 12372,
+            "code": "3373629000",
+            "name": "Beef & Cheese Jalapeño Bagel",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/f5239e58-8fa7-4eac-84d9-3c66b8cd059e?",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 21000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "oboycoffeetoast",
+            "id": "oboycoffeetoast",
+            "code": "6136278",
+            "name": "O-Boy Coffee Toast",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/b9ef6526-5203-cdc0-3bfb-9fef59331d9e",
+            "desc": "",
+            "price": 13000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 17000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "saltbreadabon",
+            "id": "saltbreadabon",
+            "code": "5577304",
+            "name": "Salt Bread Abon",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/f19ebfd0-7c6f-437a-bcc0-7f74f6925058?",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "milkycarameldanish",
+            "id": "milkycarameldanish",
+            "code": "5621573",
+            "name": "Milky Caramel Danish",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/637a4b79-d9c2-bd87-8f03-1193081ccdd8",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chickencurrypastry",
+            "id": "chickencurrypastry",
+            "code": "9169407",
+            "name": "Chicken Curry Pastry",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/b9beb58d-ed91-d9b4-9a9a-2b517c10d692",
+            "desc": "",
+            "price": 15500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 22000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "almondcroissant",
+            "id": "almondcroissant",
+            "code": "2741108",
+            "name": "Almond Croissant",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/f8cdaee0-3342-7918-11a5-591c0eb1fb7b",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "berrylovecromboloni",
+            "id": "berrylovecromboloni",
+            "code": "2423168",
+            "name": "Berry Love Cromboloni",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/7605dd93-9485-38f2-f084-0381223f6431",
+            "desc": "",
+            "price": 14000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 19000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "coffeebutterbun",
+            "id": "coffeebutterbun",
+            "code": "8522928",
+            "name": "Coffee Butter Bun",
+            "category": "Coffee",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/260392da-f8b0-429e-a3a7-508012149cfc?",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 11000,
+            "outletPrice": 11000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": ""
+        },
+        {
+            "key": "canelearen",
+            "id": "canelearen",
+            "code": "7155543",
+            "name": "Canele Aren",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/2f10db5e-dc25-4c95-ab40-f9a68703d27f?",
+            "desc": "",
+            "price": 12500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 16000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "arenapplepie",
+            "id": "arenapplepie",
+            "code": "4896739",
+            "name": "Aren Apple Pie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/80983770-c86b-4f42-87d3-baf19a89475a?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocomuffin",
+            "id": "chocomuffin",
+            "code": "9695424",
+            "name": "Choco Muffin",
+            "category": "Non Coffee",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/e3421782-2267-41fa-993c-6892401687e8?",
+            "desc": "",
+            "price": 12500,
+            "largePrice": null,
+            "normalPrice": 16000,
+            "outletPrice": 16000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": false,
+            "isSpecial": true,
+            "noLarge": false,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": ""
+        },
+        {
+            "key": "blueberrymuffin",
+            "id": "blueberrymuffin",
+            "code": "4926513",
+            "name": "Blueberry Muffin",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/13e13e9b-7bf3-4669-a3e6-43570a8828c7?",
+            "desc": "",
+            "price": 12500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 16000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "chocomochaswirltoast",
+            "id": "chocomochaswirltoast",
+            "code": "2962659",
+            "name": "Choco Mocha Swirl Toast",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/a93db406-e9c3-48dc-86df-4f808dfd16f1?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "donuttiramisu",
+            "id": "donuttiramisu",
+            "code": "3589180",
+            "name": "Donut Tiramisu",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/478fbae3-8940-49fb-94cf-ca70fdd52561?",
+            "desc": "",
+            "price": 11500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "danishtiramisu",
+            "id": "danishtiramisu",
+            "code": "1062352",
+            "name": "Danish Tiramisu",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/0b311644-e905-48d0-96f1-924a45af427a?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 20000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "saltbreadbeefandcheese",
+            "id": "saltbreadbeefandcheese",
+            "code": "9662020",
+            "name": "Salt Bread Beef and Cheese",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/410c7306-c66a-42c7-a3d6-fcc558dad1cb?",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "caneleoriginal",
+            "id": "caneleoriginal",
+            "code": "9578843",
+            "name": "Canele Original",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/6436c2b7-a0af-46cd-9f39-697d6a7c279b?",
+            "desc": "",
+            "price": 11500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotigulungabon",
+            "id": "rotigulungabon",
+            "code": "4969636",
+            "name": "Roti Gulung Abon",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/36023bf1-58b1-4715-8047-7e690ea297a4?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 18000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotigulungaren",
+            "id": "rotigulungaren",
+            "code": "8025716",
+            "name": "Roti Gulung Aren",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/122b5ed3-6b76-4f85-9b82-ec1ecdfa8045?",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "dirtycroissantmilo",
+            "id": "dirtycroissantmilo",
+            "code": "3956626",
+            "name": "Dirty Croissant Milo",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/44414411-39cf-45d1-8d59-33a2685f8a5e?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 20000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "saltbreadsausage",
+            "id": "saltbreadsausage",
+            "code": "7461857",
+            "name": "Salt Bread Sausage",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/11a1051f-649c-4fd7-b951-e44b4e121ec4?",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 15000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "redvelvetmadnesscookie",
+            "id": "redvelvetmadnesscookie",
+            "code": "9971392",
+            "name": "Red Velvet Madness Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/a65e4077-0dab-8830-5552-5475db67d4fc",
+            "desc": "",
+            "price": 17000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 25000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "mrhazelnutcookie",
+            "id": "mrhazelnutcookie",
+            "code": "5951155",
+            "name": "Mr. Hazelnut Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/392f5ade-0e7e-fbf8-f285-bc1b723d7bbf",
+            "desc": "",
+            "price": 19000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "jointhedarksidecookie",
+            "id": "jointhedarksidecookie",
+            "code": "8681695",
+            "name": "Join the Dark Side Cookie",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/94e34498-1f57-c04a-c44b-8eb1043ffdf4",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 21000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotidagingasapkeju",
+            "id": "rotidagingasapkeju",
+            "code": "1564033",
+            "name": "Roti Daging Asap Keju",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/0296d4ef-25c9-387b-f5b6-83e8c423872c",
+            "desc": "",
+            "price": 11500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "rotibasoayam",
+            "id": "rotibasoayam",
+            "code": "9907278",
+            "name": "Roti Baso Ayam",
+            "category": "Food",
+            "sourceCategory": "Food",
+            "img": "https://cdn.kopikenangan.com/public/8d60084a-3634-2ef7-2aec-b20930b5c5c1",
+            "desc": "",
+            "price": 12500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 16000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "largeNormal": null,
+            "isSoldOut": true,
+            "notCarried": true,
+            "isFood": true,
+            "isSpecial": true,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": "",
+            "largeBase": null
+        },
+        {
+            "key": "bluebericano",
+            "id": 12680,
+            "code": "8135202000",
+            "name": "Bluebericano",
+            "category": "Coffee",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/30f5c438-6a70-4db5-aaf0-16ee8427fce2?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "largeNormal": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "strawbericano",
+            "id": 12681,
+            "code": "4724909000",
+            "name": "Strawbericano",
+            "category": "Coffee",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/aa68b0d7-c9c1-4e87-b031-2430f04b12dd?",
+            "desc": "",
+            "price": 14500,
+            "largePrice": 18000,
+            "normalPrice": 19000,
+            "outletPrice": 19000,
+            "largeBase": 26000,
+            "largeNormal": 26000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "creamycheesecakelatte",
+            "id": 12686,
+            "code": "5050916000",
+            "name": "Creamy Cheesecake Latte",
+            "category": "Coffee",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ed855b95-d101-4823-ba23-b99105cf0d78?",
+            "desc": "",
+            "price": 16000,
+            "largePrice": 19500,
+            "normalPrice": 22000,
+            "outletPrice": 22000,
+            "largeBase": 29000,
+            "largeNormal": 29000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "strawberrycheesecakefrappe",
+            "id": 12703,
+            "code": "1227400000",
+            "name": "Strawberry Cheesecake Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/f71001ae-e6cd-4b4d-b73a-7b7e9a7816ac?",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 21500,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 33000,
+            "largeNormal": 33000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "blueberrycheesecakefrappe",
+            "id": 12704,
+            "code": "4804341000",
+            "name": "Blueberry Cheesecake Frappe",
+            "category": "Frappe",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/c7a78fd5-cee2-4c27-9d12-e36c38a91f9a?",
+            "desc": "",
+            "price": 18000,
+            "largePrice": 21500,
+            "normalPrice": 26000,
+            "outletPrice": 26000,
+            "largeBase": 33000,
+            "largeNormal": 33000,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": false,
+            "options": {
+                "sizes": [
+                    "Regular",
+                    "Large"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "chococreamlongbread",
+            "id": 12726,
+            "code": "1084813000",
+            "name": "Choco Cream Long Bread",
+            "category": "Food",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/0fe39052-8478-4fd3-b405-02e03657d9d0?",
+            "desc": "",
+            "price": 12000,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": ""
+        },
+        {
+            "key": "chamomiletea",
+            "id": 12679,
+            "code": "7405743000",
+            "name": "Chamomile Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non Coffee",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/120fb0d0-27f4-49a8-aa07-da07a6b48afc?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "jasminegreentea",
+            "id": 12678,
+            "code": "7070882000",
+            "name": "Jasmine Green Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non Coffee",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/65e29b27-4639-4623-aa95-bd27929ecbe1?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "englishbreakfasttea",
+            "id": 12676,
+            "code": "4107918000",
+            "name": "English Breakfast Tea",
+            "category": "Non Coffee",
+            "sourceCategory": "Non Coffee",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ea783fdf-b6b6-4722-bc32-4b1c5c7ea28a?",
+            "desc": "",
+            "price": 13500,
+            "largePrice": null,
+            "normalPrice": 17000,
+            "outletPrice": 17000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "airmineral",
+            "id": 9870,
+            "code": "4306862000",
+            "name": "Air Mineral",
+            "category": "Non Coffee",
+            "sourceCategory": "Non Coffee",
+            "img": "https://cdn.kopikenangan.com/public/a05ec204-65cd-2025-adcf-c7f141ce21c3",
+            "desc": "",
+            "price": 10000,
+            "largePrice": null,
+            "normalPrice": 10000,
+            "outletPrice": 10000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "steepcoffeebrewed",
+            "id": 12682,
+            "code": "9625927032",
+            "name": "Steep Coffee (Brewed)",
+            "category": "Coffee",
+            "sourceCategory": "Manual Brew",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/ce2469ad-8295-41df-9a9a-d055c22abc28?",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "dripbagcoffeebrewed",
+            "id": 11580,
+            "code": "1382675028",
+            "name": "Drip Bag Coffee (Brewed)",
+            "category": "Coffee",
+            "sourceCategory": "Manual Brew",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/cd57a1d3-d2c0-42be-b2d5-5140607004b9?",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice",
+                    "Hot"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "cookiesncreamcheesycake",
+            "id": 12723,
+            "code": "2201038000",
+            "name": "Cookies n’ Cream Cheesycake",
+            "category": "Frappe",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/69d989df-2f31-4b3d-840b-3b9cc575fbd0?",
+            "desc": "",
+            "price": 15000,
+            "largePrice": null,
+            "normalPrice": 20000,
+            "outletPrice": 20000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": false,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [
+                    "Regular"
+                ],
+                "temps": [
+                    "Ice"
+                ],
+                "ices": [
+                    "Normal Ice",
+                    "Less Ice",
+                    "No Ice"
+                ],
+                "sugars": [
+                    "Normal Sugar",
+                    "Less Sugar",
+                    "No Sugar"
+                ]
+            },
+            "tag": ""
+        },
+        {
+            "key": "vanillacreamlongbread",
+            "id": 12725,
+            "code": "8649475000",
+            "name": "Vanilla Cream Long Bread",
+            "category": "Food",
+            "sourceCategory": "Baru!",
+            "img": "https://cdn.kopikenangan.com/ID/release/pub/kk-api-management/product/898ed23b-5f73-4724-a399-6a3821d93c7b?",
+            "desc": "",
+            "price": 11500,
+            "largePrice": null,
+            "normalPrice": 0,
+            "outletPrice": 14000,
+            "largeBase": null,
+            "largeNormal": null,
+            "customPrice": false,
+            "discount": null,
+            "discountLabel": "",
+            "isSoldOut": false,
+            "notCarried": false,
+            "isFood": true,
+            "isSpecial": false,
+            "noLarge": true,
+            "options": {
+                "sizes": [],
+                "temps": [],
+                "ices": [],
+                "sugars": []
+            },
+            "tag": ""
+        }
+    ],
+    "bundleAll": true,
+    "outlet": "KK.SBY.RKABNGAN",
+    "preview": false,
+    "updatedAt": "2026-12-02T21:07:42+07:00"
+}
