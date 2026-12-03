@@ -15,16 +15,16 @@ if ($method === 'OPTIONS') {
     exit(0);
 }
 
-require_once __DIR__ . '/../config.php';
-require_once __DIR__ . '/../includes/SimpleMongo.php';
-require_once __DIR__ . '/../includes/SimpleRedis.php';
+require_once __DIR__ . '/../../config.php';
+require_once __DIR__ . '/../../includes/SimpleMongo.php';
+require_once __DIR__ . '/../../includes/SimpleRedis.php';
 
-$dataPath = __DIR__ . '/../data/reviews.json';
+$dataPath = __DIR__ . '/../../data/reviews.json';
 $tempPath = (defined('CACHE_PATH') ? CACHE_PATH : sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'kedaikyuti_cache') . DIRECTORY_SEPARATOR . 'reviews.json';
 
 function getAdminPasscode(): string {
     $code = (string)config('admin.passcode', 'WHOSUTII26');
-    $pricingPath = __DIR__ . '/../data/pricing_settings.json';
+    $pricingPath = __DIR__ . '/../../data/pricing_settings.json';
     if (file_exists($pricingPath)) {
         $pData = json_decode(@file_get_contents($pricingPath), true);
         if (!empty($pData['admin_passcode'])) {
@@ -187,7 +187,7 @@ try {
                 $deletedName = $rev['name'] ?? 'Customer';
                 // Delete photo file if locally stored
                 if (!empty($rev['photo']) && strpos($rev['photo'], 'assets/img/reviews/') === 0) {
-                    $localImg = __DIR__ . '/../' . $rev['photo'];
+                    $localImg = __DIR__ . '/../../' . $rev['photo'];
                     if (file_exists($localImg)) {
                         @unlink($localImg);
                     }
@@ -246,7 +246,7 @@ try {
         $cleanPhoto = '';
         if (!empty($photo)) {
             if (strpos($photo, 'data:image/') === 0) {
-                $imgDir = __DIR__ . '/../assets/img/reviews';
+                $imgDir = __DIR__ . '/../../assets/img/reviews';
                 if (!is_dir($imgDir)) {
                     @mkdir($imgDir, 0755, true);
                 }

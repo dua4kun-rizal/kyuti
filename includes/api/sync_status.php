@@ -6,7 +6,7 @@
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: public, max-age=30, s-maxage=60');
 
-require_once __DIR__ . '/../config.php';
+require_once __DIR__ . '/../../config.php';
 
 $status = [
     'success' => true,
@@ -15,9 +15,9 @@ $status = [
 ];
 
 // Check master files
-$outletsFile = __DIR__ . '/../data/outlets_master.json';
-$menuFile = __DIR__ . '/../data/menu_master.json';
-$wifiFile = __DIR__ . '/../data/wifi_master.json';
+$outletsFile = __DIR__ . '/../../data/outlets_master.json';
+$menuFile = __DIR__ . '/../../data/menu_master.json';
+$wifiFile = __DIR__ . '/../../data/wifi_master.json';
 
 $status['master_files'] = [
     'outlets_exists' => file_exists($outletsFile),

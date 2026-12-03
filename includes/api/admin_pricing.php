@@ -15,12 +15,12 @@ if ($method === 'OPTIONS') {
     exit(0);
 }
 
-require_once __DIR__ . '/../config.php';
-require_once __DIR__ . '/../includes/KopiKenanganApi.php';
-require_once __DIR__ . '/../includes/SimpleRedis.php';
+require_once __DIR__ . '/../../config.php';
+require_once __DIR__ . '/../../includes/KopiKenanganApi.php';
+require_once __DIR__ . '/../../includes/SimpleRedis.php';
 
 $validPasscode = trim((string)config('admin.passcode', 'WHOSUTII26'));
-$dataPath = __DIR__ . '/../data/pricing_settings.json';
+$dataPath = __DIR__ . '/../../data/pricing_settings.json';
 $tempPath = (defined('CACHE_PATH') ? CACHE_PATH : sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'kedaikyuti_cache') . DIRECTORY_SEPARATOR . 'pricing_settings.json';
 
 // Function to get current merged pricing configuration

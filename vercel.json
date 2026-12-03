@@ -1,7 +1,7 @@
 {
   "version": 2,
   "functions": {
-    "api/*.php": {
+    "api/index.php": {
       "runtime": "vercel-php@0.7.2",
       "includeFiles": "config.php,index.php,includes/**,data/**"
     }
@@ -22,48 +22,20 @@
       }
     },
     {
-      "src": "/api/kopken/outlets/?",
-      "dest": "/api/outlets.php"
+      "src": "^/api/kopken/menu/([^/]+)/?$",
+      "dest": "/api/index.php?__route=menu&outlet=$1"
     },
     {
-      "src": "/api/kopken/item/?",
-      "dest": "/api/item.php"
+      "src": "^/api/kopken/track/([^/]+)/?$",
+      "dest": "/api/index.php?__route=track&code=$1"
     },
     {
-      "src": "/api/kopken/wifi/?",
-      "dest": "/api/wifi.php"
+      "src": "^/api/kopken/(outlets|item|wifi|menu|track|order|stock)/?$",
+      "dest": "/api/index.php?__route=$1"
     },
     {
-      "src": "/api/kopken/menu/([^/]+)/?",
-      "dest": "/api/menu.php?outlet=$1"
-    },
-    {
-      "src": "/api/kopken/menu/?",
-      "dest": "/api/menu.php"
-    },
-    {
-      "src": "/api/kopken/track/([^/]+)/?",
-      "dest": "/api/track.php?code=$1"
-    },
-    {
-      "src": "/api/kopken/track/?",
-      "dest": "/api/track.php"
-    },
-    {
-      "src": "/api/kopken/order/?",
-      "dest": "/api/order.php"
-    },
-    {
-      "src": "/api/kopken/stock/?",
-      "dest": "/api/stock.php"
-    },
-    {
-      "src": "/api/brand/?",
-      "dest": "/api/brand.php"
-    },
-    {
-      "src": "/api/(.*)",
-      "dest": "/api/$1"
+      "src": "^/api/([a-z0-9_]+)(?:\\.php)?/?$",
+      "dest": "/api/index.php?__route=$1"
     },
     {
       "src": "/(.*)",

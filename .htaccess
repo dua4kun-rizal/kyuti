@@ -2,15 +2,11 @@
     RewriteEngine On
     RewriteBase /
 
-    # API Routing Fallbacks
-    RewriteRule ^api/kopken/outlets/?$ api/outlets.php [QSA,L]
-    RewriteRule ^api/kopken/item/?$ api/item.php [QSA,L]
-    RewriteRule ^api/kopken/wifi/?$ api/wifi.php [QSA,L]
-    RewriteRule ^api/kopken/menu/([^/]+)/?$ api/menu.php?outlet=$1 [QSA,L]
-    RewriteRule ^api/kopken/menu/?$ api/menu.php [QSA,L]
-    RewriteRule ^api/kopken/track/([^/]+)/?$ api/track.php?code=$1 [QSA,L]
-    RewriteRule ^api/kopken/track/?$ api/track.php [QSA,L]
-    RewriteRule ^api/kopken/order/?$ api/order.php [QSA,L]
+    # Unified API Routing -> api/index.php
+    RewriteRule ^api/kopken/menu/([^/]+)/?$ api/index.php?__route=menu&outlet=$1 [QSA,L]
+    RewriteRule ^api/kopken/track/([^/]+)/?$ api/index.php?__route=track&code=$1 [QSA,L]
+    RewriteCond %{REQUEST_URI} !/api/index\.php$ [NC]
+    RewriteRule ^api/(.*)$ api/index.php [QSA,L]
 </IfModule>
 
 # Prevent directory browsing

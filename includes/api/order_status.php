@@ -13,13 +13,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
     exit(0);
 }
 
-require_once __DIR__ . '/../config.php';
-require_once __DIR__ . '/../includes/KopiKenanganApi.php';
-require_once __DIR__ . '/../includes/SimpleRedis.php';
+require_once __DIR__ . '/../../config.php';
+require_once __DIR__ . '/../../includes/KopiKenanganApi.php';
+require_once __DIR__ . '/../../includes/SimpleRedis.php';
 
 function getAdminPasscode(): string {
     $code = (string)config('admin.passcode', 'WHOSUTII26');
-    $pricingPath = __DIR__ . '/../data/pricing_settings.json';
+    $pricingPath = __DIR__ . '/../../data/pricing_settings.json';
     if (file_exists($pricingPath)) {
         $json = @file_get_contents($pricingPath);
         $data = json_decode($json, true);

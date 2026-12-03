@@ -10,4 +10,4 @@ echo.
 echo Server berjalan di http://localhost:8000
 echo Tekan [Ctrl + C] untuk mematikan server.
 echo.
-php -S localhost:8000
+php -S localhost:8000 router.php

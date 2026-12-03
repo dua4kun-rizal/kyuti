@@ -16,8 +16,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'OPTIONS') {
     exit(0);
 }
 
-require_once __DIR__ . '/../config.php';
-require_once __DIR__ . '/../includes/KopiKenanganApi.php';
+require_once __DIR__ . '/../../config.php';
+require_once __DIR__ . '/../../includes/KopiKenanganApi.php';
 
 try {
     $api = new KopiKenanganApi();
